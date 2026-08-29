@@ -1,0 +1,48 @@
+<div class="calculadora-container">
+  
+  <!-- Num 1 -->
+  <div class="campo">
+    <label>Num 1</label>
+    <input type="number" [(ngModel)]="numero1">
+  </div>
+
+  <!-- Op. -->
+  <div class="campo">
+    <label>Op.</label>
+    <select [(ngModel)]="operacion">
+      <option value="+">+</option>
+      <option value="-">-</option>
+      <option value="*">*</option>
+      <option value="/">/</option>
+    </select>
+  </div>
+
+  <!-- num 2 -->
+  <div class="campo">
+    <label>num 2</label>
+    <input type="number" [(ngModel)]="numero2">
+  </div>
+
+  <!-- Botón Operar -->
+  <div class="campo-boton">
+    <button (click)="operar()">Operar</button>
+  </div>
+
+  <!-- Resultado -->
+  <div class="resultado">
+    <p>Resultado = <span>{{ resultado !== null ? resultado : '0' }}</span></p>
+  </div>
+
+  <!-- Historial -->
+  <div class="historial">
+    <h4>Historial</h4>
+    <ul>
+      @for (item of historial; track item.fecha) {
+        <li>
+          {{ item.numero1 }} {{ item.operacion }} {{ item.numero2 }} = {{ item.resultado }}
+        </li>
+      }
+    </ul>
+  </div>
+
+</div>

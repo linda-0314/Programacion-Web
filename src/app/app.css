@@ -1,0 +1,65 @@
+.calculadora-container {
+  max-width: 300px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+.campo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.campo label {
+  width: 60px;
+  font-size: 16px;
+}
+
+input, select {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #000;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.campo-boton {
+  text-align: center;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 30px;
+  border: 2px solid #000;
+  border-radius: 20px;
+  background-color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:active {
+  background-color: #eee;
+}
+
+.resultado {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.historial h4 {
+  margin: 10px 0 5px 0;
+  font-weight: normal;
+  text-decoration: underline;
+}
+
+.historial ul {
+  list-style: none;
+  padding-left: 15px;
+  margin: 0;
+}
+
+.historial li {
+  margin-bottom: 5px;
+  font-family: monospace;
+  font-size: 16px;
+}
