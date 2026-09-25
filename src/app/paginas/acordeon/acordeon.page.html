@@ -1,0 +1,36 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <!-- Botón para regresar automáticamente a la lista principal (Home) -->
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Acordeón</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <h2>Ejemplo de Acordeón</h2>
+
+  <ion-accordion-group>
+    <ion-accordion value="first">
+      <ion-item slot="header" color="light">
+        <ion-label>Primer Acordeón</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">Primer Contenido</div>
+    </ion-accordion>
+
+    <ion-accordion value="second">
+      <ion-item slot="header" color="light">
+        <ion-label>Segundo Acordeón</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">Segundo Contenido</div>
+    </ion-accordion>
+
+    <ion-accordion value="third">
+      <ion-item slot="header" color="light">
+        <ion-label>Tercer Acordeón</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">Tercer Contenido</div>
+    </ion-accordion>
+  </ion-accordion-group>
+</ion-content>

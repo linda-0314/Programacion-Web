@@ -1,0 +1,18 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Barra de búsqueda</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-searchbar [(ngModel)]="termino" placeholder="Buscar fruta..."></ion-searchbar>
+  
+  <ion-list>
+    <ion-item *ngFor="let item of filtrar()">
+      <ion-label>{{ item }}</ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

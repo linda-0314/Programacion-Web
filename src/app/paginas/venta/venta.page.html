@@ -1,0 +1,22 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Ventana Flotante (Popover)</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <h2>Ejemplo de Ventana Flotante</h2>
+  
+  <ion-button id="abrir-popover">Abrir popover</ion-button>
+
+  <ion-popover trigger="abrir-popover" [dismissOnSelect]="true">
+    <ng-template>
+      <ion-content class="ion-padding">
+        Esta es una ventana flotante.
+      </ion-content>
+    </ng-template>
+  </ion-popover>
+</ion-content>

@@ -1,0 +1,64 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>menu</ion-title>
+  </ion-toolbar>
+</ion-header>
+<!-- Primer Menú (Izquierda) -->
+<ion-menu menuId="first-menu" contentId="main-content">
+  
+  <ion-content class="ion-padding">
+    <ion-list>
+      <ion-item>Menu Item</ion-item>
+      <ion-item>Menu Item</ion-item>
+      <ion-item>Menu Item</ion-item>
+      <ion-item>Menu Item</ion-item>
+      <ion-item>Menu Item</ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<!-- Segundo Menú (Derecha) -->
+<ion-menu menuId="second-menu" side="end" contentId="main-content">
+  <ion-header>
+    <ion-toolbar color="tertiary">
+      <ion-title>Second Menu</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content class="ion-padding">
+    <ion-list>
+      <ion-item>Menu Item</ion-item>
+      <ion-item>Menu Item</ion-item>
+      <ion-item>Menu Item</ion-item>
+      <ion-item>Menu Item</ion-item>
+      <ion-item>Menu Item</ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<!-- Contenido Principal de la Página -->
+<div class="ion-page" id="main-content">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-buttons slot="start">
+        <ion-back-button defaultHref="/home"></ion-back-button>
+      </ion-buttons>
+      <ion-title>Menús Múltiples</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <ion-content class="ion-padding">
+    <h2>Ejemplo de Menús Múltiples (ion-menu)</h2>
+    <p>Haz clic en los botones para desplegar cada menú lateral:</p>
+
+    <ion-menu-toggle menu="first-menu">
+      <ion-button expand="block">Open First Menu</ion-button>
+    </ion-menu-toggle>
+
+    <ion-menu-toggle menu="second-menu">
+      <ion-button expand="block" color="tertiary">Open Second Menu</ion-button>
+    </ion-menu-toggle>
+  </ion-content>
+</div>
